@@ -1,0 +1,115 @@
+
+body {
+    background-color: #061225;
+    color: #edf4ff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* TOP BAR */
+.topbar {
+    background-color: #111f34;
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 4%;
+    border-bottom: 1px solid #2a3d59;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* N LOGO */
+.brand-logo {
+    background-color: #287ee8;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.brand p {
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #edf4ff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #54a5ff;
+}
+
+/* HEADER RIGHT */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #16ad67;
+    font-size: 14px;
+}
+
+/* ONLINE DOT */
+.online-dot {
+    width: 9px;
+    height: 9px;
+    background-color: #16ad67;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* LIVE CLOCK */
+
+   #clock {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 15px;
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 105px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+
+/* BUTTON */
+button {
+    background: #287ee8;
+    color: #edf4ff;
+    border: 0;
+    padding: 13px 24px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1765c3;
+}
